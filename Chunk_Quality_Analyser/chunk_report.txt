@@ -1,0 +1,110 @@
+Chunk Quality Comparison Report
+Splitter: CharacterTextSplitter
+Total Chunks: 12
+Min Length: 55
+Max Length: 1915
+Average Length: 1235.5
+Splitter: RecursiveCharacterTextSplitter
+Total Chunks: 124
+Min Length: 13
+Max Length: 149
+Average Length: 125.92
+Splitter: TokenTextSplitter
+Total Chunks: 54
+Min Length: 75
+Max Length: 447
+Average Length: 300.2
+Chunk Quality Comparison Report
+		Splitter: CharacterTextSplitter
+Total Chunks: 12
+Min Length: 55
+Max Length: 1915
+Average Length: 1235.5
+
+
+		Splitter: RecursiveCharacterTextSplitter
+Total Chunks: 124
+Min Length: 13
+Max Length: 149
+Average Length: 125.92
+
+
+		Splitter: TokenTextSplitter
+Total Chunks: 54
+Min Length: 75
+Max Length: 447
+Average Length: 300.2
+
+
+
+
+		Chunk Quality Comparison Report
+		Splitter: CharacterTextSplitter
+Total Chunks: 12
+Min Length: 55
+Max Length: 1915
+Average Length: 1235.5
+
+
+		Splitter: RecursiveCharacterTextSplitter
+Total Chunks: 124
+Min Length: 13
+Max Length: 149
+Average Length: 125.92
+
+
+		Splitter: TokenTextSplitter
+Total Chunks: 54
+Min Length: 75
+Max Length: 447
+Average Length: 300.2
+
+
+
+
+		Chunk Quality Comparison Report
+		Splitter: CharacterTextSplitter
+Total Chunks: 12
+Min Length: 55
+Max Length: 1915
+Average Length: 1235.5
+
+
+		Splitter: RecursiveCharacterTextSplitter
+Total Chunks: 124
+Min Length: 13
+Max Length: 149
+Average Length: 125.92
+
+
+		Splitter: TokenTextSplitter
+Total Chunks: 54
+Min Length: 75
+Max Length: 447
+Average Length: 300.2
+
+
+
+
+		Chunk Quality Comparison Report
+		Splitter: CharacterTextSplitter
+Total Chunks: 12
+Min Length: 55
+Max Length: 1915
+Average Length: 1235.5
+
+
+		Splitter: RecursiveCharacterTextSplitter
+Total Chunks: 124
+Min Length: 13
+Max Length: 149
+Average Length: 125.92
+
+
+		Splitter: TokenTextSplitter
+Total Chunks: 54
+Min Length: 75
+Max Length: 447
+Average Length: 300.2
+
+

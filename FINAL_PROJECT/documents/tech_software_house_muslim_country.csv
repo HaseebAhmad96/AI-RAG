@@ -1,0 +1,76 @@
+Employee_ID,Name,Department,Location,Salary_USD
+TECH-1000,Fatima 74,AI Development,"Jakarta, Indonesia",9563
+TECH-1001,Omar 7,Cybersecurity,"Jakarta, Indonesia",11659
+TECH-1002,Mariam 8,Cybersecurity,"Kuala Lumpur, Malaysia",8348
+TECH-1003,Ahmed 61,Cybersecurity,"Jakarta, Indonesia",5843
+TECH-1004,Omar 76,Cybersecurity,"Riyadh, KSA",5294
+TECH-1005,Mustafa 20,UI/UX Design,"Riyadh, KSA",9620
+TECH-1006,Layla 62,Blockchain,"Jakarta, Indonesia",4371
+TECH-1007,Fatima 41,AI Development,"Istanbul, Turkey",6318
+TECH-1008,Mustafa 10,Cloud Computing,"Riyadh, KSA",11283
+TECH-1009,Zainab 39,Blockchain,"Jakarta, Indonesia",9601
+TECH-1010,Ahmed 100,AI Development,"Riyadh, KSA",11772
+TECH-1011,Fatima 84,AI Development,"Jakarta, Indonesia",8433
+TECH-1012,Mariam 87,Cybersecurity,"Kuala Lumpur, Malaysia",4946
+TECH-1013,Aisha 21,Cybersecurity,"Dubai, UAE",8076
+TECH-1014,Mustafa 7,Cloud Computing,"Jakarta, Indonesia",9079
+TECH-1015,Omar 30,AI Development,"Istanbul, Turkey",11862
+TECH-1016,Aisha 18,AI Development,"Kuala Lumpur, Malaysia",9142
+TECH-1017,Mariam 23,Cybersecurity,"Kuala Lumpur, Malaysia",6920
+TECH-1018,Hassan 49,Cloud Computing,"Istanbul, Turkey",5639
+TECH-1019,Fatima 38,Blockchain,"Riyadh, KSA",6167
+TECH-1020,Hassan 62,Cybersecurity,"Istanbul, Turkey",5962
+TECH-1021,Omar 84,UI/UX Design,"Jakarta, Indonesia",11436
+TECH-1022,Hassan 75,Cybersecurity,"Kuala Lumpur, Malaysia",6416
+TECH-1023,Aisha 83,Cloud Computing,"Kuala Lumpur, Malaysia",8862
+TECH-1024,Hassan 5,Cybersecurity,"Dubai, UAE",11109
+TECH-1025,Ahmed 89,UI/UX Design,"Kuala Lumpur, Malaysia",10580
+TECH-1026,Layla 90,UI/UX Design,"Kuala Lumpur, Malaysia",5530
+TECH-1027,Aisha 87,UI/UX Design,"Riyadh, KSA",9931
+TECH-1028,Hassan 2,Cybersecurity,"Riyadh, KSA",9998
+TECH-1029,Fatima 24,Cybersecurity,"Dubai, UAE",6599
+TECH-1030,Mustafa 46,Blockchain,"Istanbul, Turkey",6806
+TECH-1031,Ahmed 62,Cloud Computing,"Kuala Lumpur, Malaysia",9179
+TECH-1032,Youssef 71,Cloud Computing,"Riyadh, KSA",11524
+TECH-1033,Hassan 88,AI Development,"Dubai, UAE",4750
+TECH-1034,Mariam 100,UI/UX Design,"Riyadh, KSA",7503
+TECH-1035,Ahmed 86,Cloud Computing,"Riyadh, KSA",6196
+TECH-1036,Omar 38,UI/UX Design,"Kuala Lumpur, Malaysia",11881
+TECH-1037,Layla 72,AI Development,"Jakarta, Indonesia",5788
+TECH-1038,Hassan 47,Blockchain,"Dubai, UAE",11096
+TECH-1039,Youssef 6,Cybersecurity,"Istanbul, Turkey",8156
+TECH-1040,Mariam 40,UI/UX Design,"Jakarta, Indonesia",6109
+TECH-1041,Fatima 44,Cybersecurity,"Kuala Lumpur, Malaysia",4048
+TECH-1042,Mustafa 22,Cybersecurity,"Riyadh, KSA",4098
+TECH-1043,Aisha 3,Blockchain,"Jakarta, Indonesia",6211
+TECH-1044,Youssef 99,UI/UX Design,"Riyadh, KSA",5811
+TECH-1045,Youssef 93,AI Development,"Kuala Lumpur, Malaysia",11869
+TECH-1046,Fatima 65,Cybersecurity,"Riyadh, KSA",9948
+TECH-1047,Aisha 33,Cloud Computing,"Istanbul, Turkey",5820
+TECH-1048,Youssef 8,UI/UX Design,"Istanbul, Turkey",8285
+TECH-1049,Zainab 67,AI Development,"Riyadh, KSA",7646
+TECH-1050,Mariam 22,AI Development,"Istanbul, Turkey",4668
+TECH-1051,Mustafa 85,Cybersecurity,"Dubai, UAE",6564
+TECH-1052,Omar 56,AI Development,"Kuala Lumpur, Malaysia",10763
+TECH-1053,Zainab 55,Blockchain,"Dubai, UAE",9019
+TECH-1054,Fatima 21,UI/UX Design,"Riyadh, KSA",6425
+TECH-1055,Layla 52,Cloud Computing,"Istanbul, Turkey",11999
+TECH-1056,Layla 37,AI Development,"Jakarta, Indonesia",6059
+TECH-1057,Hassan 88,Cloud Computing,"Jakarta, Indonesia",9945
+TECH-1058,Mariam 34,Blockchain,"Kuala Lumpur, Malaysia",5399
+TECH-1059,Ahmed 59,UI/UX Design,"Dubai, UAE",10024
+TECH-1060,Fatima 88,UI/UX Design,"Riyadh, KSA",5696
+TECH-1061,Youssef 67,Blockchain,"Dubai, UAE",9806
+TECH-1062,Hassan 10,Cloud Computing,"Istanbul, Turkey",7271
+TECH-1063,Zainab 48,Cloud Computing,"Jakarta, Indonesia",7657
+TECH-1064,Youssef 36,Cloud Computing,"Kuala Lumpur, Malaysia",5197
+TECH-1065,Mustafa 10,Cloud Computing,"Jakarta, Indonesia",8459
+TECH-1066,Omar 100,Blockchain,"Dubai, UAE",10145
+TECH-1067,Zainab 84,AI Development,"Kuala Lumpur, Malaysia",10433
+TECH-1068,Zainab 8,AI Development,"Kuala Lumpur, Malaysia",6229
+TECH-1069,Mustafa 14,UI/UX Design,"Dubai, UAE",4347
+TECH-1070,Ahmed 64,AI Development,"Dubai, UAE",10050
+TECH-1071,Ahmed 98,UI/UX Design,"Kuala Lumpur, Malaysia",9875
+TECH-1072,Mariam 100,Cybersecurity,"Riyadh, KSA",5603
+TECH-1073,Fatima 22,Blockchain,"Istanbul, Turkey",8961
+TECH-1074,Ahmed 22,Cloud Computing,"Kuala Lumpur, Malaysia",6822

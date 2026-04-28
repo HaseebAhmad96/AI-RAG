@@ -1,0 +1,10 @@
+Retrieval-Augmented Generation (RAG) is an advanced paradigm in natural language processing that combines the strengths of retrieval-based methods 
+and large generative language models (LLMs).
+By grounding the generation process in external knowledge sources,
+RAG significantly improves response accuracy, reduces model hallucinations
+and enables domain-adaptive, knowledge-intensive applications.
+
+Instead of solely relying on the LLM’s internal parameters, the model queries an external retriever.
+The retriever searches through a large corpus, returning document snippets semantically relevant to the user's query.
+The LLM conditions its generation on both the input query and these retrieved documents.
+This process grounds the LLM’s output in concrete, up-to-date data, leading to more factual and contextually correct answers.
